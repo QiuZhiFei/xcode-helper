@@ -7,7 +7,7 @@ let package = Package(
   name: "xcode-helper",
   dependencies: [
     .package(url: "https://github.com/apple/swift-argument-parser", from: "0.4.0"),
-    .package(url: "https://github.com/QiuZhiFei/swift-commands", from: "0.5.0"),
+    .package(url: "https://github.com/qiuzhifei/swift-commands", from: "0.5.0"),
   ],
   targets: [
     .target(

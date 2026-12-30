@@ -12,7 +12,7 @@
       },
       {
         "package": "swift-commands",
-        "repositoryURL": "https://github.com/QiuZhiFei/swift-commands",
+        "repositoryURL": "https://github.com/qiuzhifei/swift-commands",
         "state": {
           "branch": null,
           "revision": "55b5cccb0d5068e0c6a291caa31322f98b9cc6fc",

@@ -33,15 +33,15 @@ Show Xcode cache files
 list cache files:
 ------------------------
 archives
-4.9G  ${HOME}/Library/Developer/Xcode/Archives
+4.9G  /Users/zhifeiqiu/Library/Developer/Xcode/Archives
 simulators
-5.9G  ${HOME}/Library/Developer/CoreSimulator/Devices
+5.9G  /Users/zhifeiqiu/Library/Developer/CoreSimulator/Devices
 deviceSupport
-38G  ${HOME}/Library/Developer/Xcode
+38G  /Users/zhifeiqiu/Library/Developer/Xcode
 derivedData
-27G  ${HOME}/Library/Developer/Xcode/DerivedData
+27G  /Users/zhifeiqiu/Library/Developer/Xcode/DerivedData
 previews
-135M  ${HOME}/Library/Developer/Xcode/UserData/Previews/Simulator Devices
+135M  /Users/zhifeiqiu/Library/Developer/Xcode/UserData/Previews/Simulator Devices
 coreSimulatorCaches
-6.2G  ${HOME}/Library/Developer/CoreSimulator/Caches/dyld
+6.2G  /Users/zhifeiqiu/Library/Developer/CoreSimulator/Caches/dyld
 ```
